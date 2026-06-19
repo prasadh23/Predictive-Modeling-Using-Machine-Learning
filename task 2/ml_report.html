@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Machine Learning Report</title>
+<style>
+body {
+font-family: Arial;
+margin: 40px;
+background: #f4f6f8;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 10px;
+}
+img {
+max-width: 100%;
+margin-top: 15px;
+margin-bottom: 15px;
+border: 1px solid #ddd;
+}
+table {
+border-collapse: collapse;
+width: 100%;
+}
+th, td {
+border: 1px solid #ddd;
+padding: 10px;
+text-align: center;
+}
+th {
+background: #007acc;
+color: white;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Student Performance Prediction Report</h1>
+
+<h2>Regression Model Comparison</h2>
+
+<table>
+<tr>
+<th>Model</th>
+<th>R&sup2; Score</th>
+<th>MAE</th>
+<th>RMSE</th>
+</tr>
+
+    <tr>
+    <td>Linear Regression</td>
+    <td>0.7241</td>
+    <td>1.6467</td>
+    <td>2.3784</td>
+    </tr>
+    
+    <tr>
+    <td>Decision Tree</td>
+    <td>0.6778</td>
+    <td>1.3165</td>
+    <td>2.5705</td>
+    </tr>
+    
+    <tr>
+    <td>Random Forest</td>
+    <td>0.8036</td>
+    <td>1.1877</td>
+    <td>2.0069</td>
+    </tr>
+    
+</table>
+
+<h2>Best Regression Model</h2>
+<p><b>Random Forest</b></p>
+
+<h2>Correlation Heatmap</h2>
+<img src="correlation_heatmap.png">
+<p>Shows correlations for the numeric fields in the dataset.</p>
+
+<h2>Feature Importance</h2>
+<img src="feature_importance.png">
+<p>Displays the most influential features used by the Random Forest regressor.</p>
+
+<h2>Actual vs Predicted</h2>
+<img src="actual_vs_predicted.png">
+<p>Points close to the diagonal line indicate accurate predictions.</p>
+
+<h2>Residual Plot</h2>
+<img src="residual_plot.png">
+<p>Residuals randomly distributed around zero indicate a good model fit.</p>
+
+<h2>Classification Accuracy</h2>
+<p><b>0.8734</b></p>
+
+<h2>Confusion Matrix</h2>
+<img src="confusion_matrix.png">
+<p>The diagonal cells represent correct predictions. Higher values on the diagonal indicate better performance.</p>
+
+<h2>ROC Curve</h2>
+<img src="roc_curve.png">
+<p>AUC Score = 0.9387. Values closer to 1 indicate stronger classification performance.</p>
+
+</div>
+</body>
+</html>
